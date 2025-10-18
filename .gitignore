@@ -1,0 +1,18 @@
+# .gitignore
+__pycache__/
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.npy
+*.npz
+*.zip
+*.tar
+*.gz
+*.mp4
+*.avi
+*.wav
+*.csv  # (if large)
+data/
+logs/
+checkpoints/
