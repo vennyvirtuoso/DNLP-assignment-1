@@ -1,18 +1,2 @@
-# .gitignore
-__pycache__/
-*.pt
-*.pth
-*.h5
-*.ckpt
-*.npy
-*.npz
-*.zip
-*.tar
-*.gz
-*.mp4
-*.avi
-*.wav
-*.csv  # (if large)
-data/
-logs/
-checkpoints/
+LSTM_Encoder_word2vec/lstm_model_word2vec.pkl
+./LSTM_Encoder_word2vec/lstm_model_word2vec.pkl
